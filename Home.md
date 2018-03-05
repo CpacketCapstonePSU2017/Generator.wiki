@@ -6,5 +6,5 @@ TODO:
 
 - Sample Script
 - Output details
-- Config file details
+- Config file details [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Generator---Configuration)
 - Basic operations and description of functions (From Generator class)
