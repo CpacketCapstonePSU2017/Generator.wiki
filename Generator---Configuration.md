@@ -13,3 +13,8 @@ Getting the current configuration:
 
 `print(my_generator._Config.get_config())`
 
+Setting a new configuration:
+
+`my_generator = Generator()`
+
+`my_generator._Config.set_config('database', 7, 1.255 * 10000000, 0, 1.25 * 1500000, 0, 6, .5, datetime.date.today(), 8, 1000000, 'poisson')`
