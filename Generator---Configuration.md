@@ -1,1 +1,13 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The Generator class uses a GeneratorConfig object to configure variables required for proper operation. Code for the GeneratorConfig class can be located in the following directory: /Generator/generator_framework/generator_config.py
+
+The variables within the __init__() function should be modified to the desired values before the Generator is run, but the GeneratorConfig class does include "setter" and "getter" functions to allow these values to be updated at a later time. 
+
+
+***
+
+Getting the current configuration:
+
+`my_generator = Generator()`
+
+`print(my_generator._Config.get_config())`
+
