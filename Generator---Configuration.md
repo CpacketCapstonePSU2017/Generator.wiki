@@ -24,5 +24,6 @@ When setting each config parameter separatelly you need to set a function type a
 `self.gen_config.set_func_type(func_type_name)`
 
 The reason is that inside the setter config passes itself to a function with a given name to set parameters over there. For example for Poisson:
+
 `self.Func_Type = Poisson(self)`
 
