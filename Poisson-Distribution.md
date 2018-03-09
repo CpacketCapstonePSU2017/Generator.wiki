@@ -10,5 +10,5 @@ Generator/resources/poisson.py
 `my_generator = Generator(my_config)`
 
 ## Reference
-* get_array(int maximum, int increments):
-* generate():
+* **get_array(int maximum, int increments):** internal function used to generate Poisson arrays.
+* **generate():** called by the Generator object to create a complete Distribution array.
