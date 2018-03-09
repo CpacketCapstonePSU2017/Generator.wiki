@@ -41,7 +41,7 @@ The reason is that inside the setter config passes itself to a function with a g
 * set_config(string db_name, int days, int high_max, int high_min, int low_max, int low_min,
              int business_hrs, int shape, date() start_date, int work_hr_start, int scale,
              string func_type)
-* get_database()
+* get_database(): 
 * get_days()
 * get_high_max()
 * get_high_min()
@@ -53,7 +53,7 @@ The reason is that inside the setter config passes itself to a function with a g
 * get_work_hour_start()
 * get_scale()
 * get_func_type()
-* get_config()
+* get_config(): returns an array with the current Generator Configuration
 
 
 
