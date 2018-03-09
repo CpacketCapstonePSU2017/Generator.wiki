@@ -42,5 +42,23 @@ The reason is that inside the setter config passes itself to a function with a g
 * set_work_hour_start(int work_hr_start)
 * set_scale(int scale)
 * set_func_type(string func_type)
-* set_config()
+* set_config(database='generated_data', days=7, high_max=1.25 * 10000000, high_min=0, low_max=1.25 * 1500000, low_min=0,
+                   business_hours=6, shape=.5, start_date=datetime.date.today(), work_hour_start=8, scale=1000000,
+                   func_type='poisson')
+* get_database()
+* get_days()
+* get_high_max()
+* get_high_min()
+* get_low_max()
+* get_low_min()
+* get_business_hours()
+* get_shape()
+* get_start_date()
+* get_work_hour_start()
+* get_scale()
+* get_func_type()
+* get_config()
+
+
+
 
