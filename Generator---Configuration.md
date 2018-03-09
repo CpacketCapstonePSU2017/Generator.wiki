@@ -26,34 +26,34 @@ The reason is that inside the setter config passes itself to a function with a g
 `self.Func_Type = Poisson(self)`
 
 ## Reference
-* set_database(string db_name)
-* set_days(int days)
-* set_high_max(int high_max)
-* set_high_min(int high_min)
-* set_low_max(int low_max)
-* set_low_min(int low_min)
-* set_business_hours(int business_hrs)
-* set_shape(int shape)
-* set_start_date(date() start_date)
-* set_work_hour_start(int work_hr_start)
-* set_scale(int scale)
-* set_func_type(string func_type)
-* set_config(string db_name, int days, int high_max, int high_min, int low_max, int low_min,
+* **set_database(string db_name):** configure a new database name
+* **set_days(int days):** configure a new days value
+* **set_high_max(int high_max):** configure a new High Maximum value
+* **set_high_min(int high_min):** configure a new High Minimum value
+* **set_low_max(int low_max):** configure a new Low Maximum value
+* **set_low_min(int low_min):** configure a new Low Minimum value
+* **set_business_hours(int business_hrs):** configure a new Business Hours value
+* **set_shape(int shape):** configure a new Shape value
+* **set_start_date(date() start_date):** configure a new date value
+* **set_work_hour_start(int work_hr_start):** configure a new Work Hour Start value
+* **set_scale(int scale):** configure a new Scale value
+* **set_func_type(string func_type):** configure the distribution function type. valid inputs are "poisson" or "weibull"
+* **set_config(string db_name, int days, int high_max, int high_min, int low_max, int low_min,
              int business_hrs, int shape, date() start_date, int work_hr_start, int scale,
-             string func_type)
-* get_database(): 
-* get_days()
-* get_high_max()
-* get_high_min()
-* get_low_max()
-* get_low_min()
-* get_business_hours()
-* get_shape()
-* get_start_date()
-* get_work_hour_start()
-* get_scale()
-* get_func_type()
-* get_config(): returns an array with the current Generator Configuration
+             string func_type):** configure every variable of the GeneratorConfig object.
+* **get_database():** return the database name
+* **get_days():** return the number of days
+* **get_high_max():** return the High Maximum value
+* **get_high_min():** return the High Minimum value
+* **get_low_max():** return the Low Maximum value
+* **get_low_min():** return the Low Minimum value
+* **get_business_hours():** return the Business Hours value
+* **get_shape():** return the Shape value
+* **get_start_date():** return the date value
+* **get_work_hour_start():** return the Work Hour Start value
+* **get_scale():** return the Scale value
+* **get_func_type():** return the distribution function name
+* **get_config():** returns an array with the current Generator Configuration
 
 
 
