@@ -30,17 +30,17 @@ The reason is that inside the setter config passes itself to a function with a g
 
 ***
 # Reference
-* set_database(db_name)
-* set_days(days)
-* set_high_max(high_max)
-* set_high_min(high_min)
-* set_low_max(low_max)
-* set_low_min(low_min)
-* set_business_hours(business_hours)
+* set_database(string db_name)
+* set_days(int days)
+* set_high_max(int high_max)
+* set_high_min(int high_min)
+* set_low_max(int low_max)
+* set_low_min(int low_min)
+* set_business_hours(int business_hours)
 * set_shape(int shape)
-* set_start_date(start_date)
-* set_work_hour_start(work_hr_start)
-* set_scale(scale)
+* set_start_date(date object start_date)
+* set_work_hour_start(int work_hr_start)
+* set_scale(int scale)
 * set_func_type(func_type)
 * set_config()
 
