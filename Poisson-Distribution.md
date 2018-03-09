@@ -5,7 +5,7 @@ Generator/resources/poisson.py
 ## Sample Code
 `my_config = GeneratorConfig()`
 
-`set_func_type = "poisson"`
+`my_config.set_func_type = "poisson"`
 
 `my_generator = Generator(my_config)`
 
