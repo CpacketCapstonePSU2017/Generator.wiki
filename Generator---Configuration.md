@@ -2,7 +2,7 @@ The Generator class uses a GeneratorConfig object to configure variables require
 
 /Generator/generator_framework/generator_config.py
 
-The variables within the `__init__()` function should be modified to the desired values before the Generator is run. The GeneratorConfig class does include "setter" and "getter" functions to allow these values to be updated at a later time. 
+The variables within the `__init__()` function should be modified to the desired values before the Generator is run. See the References section for a list of available functions.  
 
 ## Sample Code
 Getting the current configuration from your Generator object:
