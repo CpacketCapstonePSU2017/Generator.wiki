@@ -41,6 +41,6 @@ The reason is that inside the setter config passes itself to a function with a g
 * set_start_date(date object start_date)
 * set_work_hour_start(int work_hr_start)
 * set_scale(int scale)
-* set_func_type(func_type)
+* set_func_type(string func_type)
 * set_config()
 
