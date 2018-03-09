@@ -4,9 +4,7 @@ The Generator class uses a GeneratorConfig object to configure variables require
 
 The variables within the `__init__()` function should be modified to the desired values before the Generator is run. The GeneratorConfig class does include "setter" and "getter" functions to allow these values to be updated at a later time. 
 
-
-***
-
+# Sample Code
 Getting the current configuration:
 
 `my_generator = Generator()`
@@ -27,8 +25,6 @@ The reason is that inside the setter config passes itself to a function with a g
 
 `self.Func_Type = Poisson(self)`
 
-
-***
 # Reference
 * set_database(string db_name)
 * set_days(int days)
