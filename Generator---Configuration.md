@@ -55,7 +55,7 @@ The reason is that inside the setter config passes itself to a function with a g
 * get_func_type()
 * get_config()
 
-  returns an array with the current Generator Configuration
+    returns an array with the current Generator Configuration
 
 
 
