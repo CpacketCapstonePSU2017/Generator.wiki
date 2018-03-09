@@ -27,3 +27,5 @@ The reason is that inside the setter config passes itself to a function with a g
 
 `self.Func_Type = Poisson(self)`
 
+
+***
