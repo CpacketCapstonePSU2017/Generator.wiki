@@ -17,13 +17,9 @@ Setting a new configuration:
 
 `my_generator._Config.set_config('database', 7, 1.255 * 10000000, 0, 1.25 * 1500000, 0, 6, .5, datetime.date.today(), 8, 1000000, 'poisson')`
 
-When setting each config parameter separatelly you need to set a function type after this:
+When setting each configuration parameter separately, it is important to note that the function type should be updated as follows:
 
-`self.gen_config.set_func_type(func_type_name)`
-
-The reason is that inside the setter config passes itself to a function with a given name to set parameters over there. For example for Poisson:
-
-`self.Func_Type = Poisson(self)`
+`my_generator._Config.set_func_type(func_type_name)`
 
 ## Reference
 * **set_database(string db_name):** configure a new database name
