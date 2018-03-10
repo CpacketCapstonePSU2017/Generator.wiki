@@ -20,4 +20,4 @@ Generator/resources/poisson.py
 
 ## Reference
 * **get_array(int maximum, int increments):** internal function used to generate Poisson arrays.
-* **generate():** called by the Generator object to create a complete Distribution array.
+* **generate():** returns a Numpy array with timestamps and byte count columns. called automatically by the Generator.
