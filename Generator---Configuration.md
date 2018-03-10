@@ -1,8 +1,8 @@
-The Generator class uses a GeneratorConfig object to configure variables required for proper operation. Code for the GeneratorConfig class can be located in the following directory: 
+The GeneratorConfig class contains the variables required for proper operation of the Generator. A user should update the hardcoded variables within the `__init__()` function before creating a Generator object. If the configuration must be updated at a later time, the GeneratorConfig class does include various "setter" and "getter" functions to update or verify the configuration. See the "Sample Code" section for examples on how to do this. The "References" section details a list of all available functionality in GeneratorConfig. 
+
+GeneratorConfig source code location:
 
 /Generator/generator_framework/generator_config.py
-
-The variables within the `__init__()` function of the file should be modified and saved before a Generator object is created. The section below will detail how to update the configuration using methods within the GeneratorConfig class. See the References section for a list of all available functionality. 
 
 ## Sample Code
 Getting the current configuration from your Generator object:
