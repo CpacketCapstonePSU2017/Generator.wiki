@@ -1,3 +1,12 @@
+Required Parameters:
+* Business_Hours
+* Work_Hour_Start
+* Days
+* Start_Date
+* Low_Max
+* High_Max
+
+
 The source code for the Poisson Distribution can be found here:
 
 Generator/resources/poisson.py
