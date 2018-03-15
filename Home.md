@@ -10,7 +10,7 @@ P1: Overall purpose and functionality of the generator
 
 ## Parameters:
 
-### The parameters for the generator are contained by the [generator configuration class](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Generator---Configuration).
+### The parameters for the generator are contained in the [generator configuration class](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Generator---Configuration).
 
 * **Business_Hours**: The number of hours you want to designate as business hours, or high-traffic hours.  This is represented as an integer value.  For example, if business hours are from 8am-5pm, then the value for Business_Hours would be 9.
    * **Default value**: 6
