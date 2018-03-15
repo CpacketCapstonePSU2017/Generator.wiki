@@ -1,6 +1,6 @@
 # Welcome to the Generator wiki!
 
-*P1: Overall purpose and functionality of the generator*
+## P1: Overall purpose and functionality of the generator*
 
 You can create a page for each of the modules.
 
