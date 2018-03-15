@@ -43,7 +43,7 @@ _P1: Overall purpose and functionality of the generator_
 * **Weibull**: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Weibull-Distribution)
 
 ## Output Details
-*output details here*
+_output details here_
 
 ## Sample Script
-*sample script here*
+_sample script here_
