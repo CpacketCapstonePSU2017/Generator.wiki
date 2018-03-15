@@ -2,17 +2,17 @@ The Poisson distribution is one of the distribution functions implemented for th
 
 Required Parameters:
 * Business_Hours: The number of hours you want to designate as business hours, or high-traffic hours.  This is represented as an integer value.  For example, if business hours are from 8am-5pm, then the value for Business_Hours would be 9.
-* * Default value: 6
+   * Default value: 6
 * Work_Hour_Start: The time at which work hours begin.  This is represented as an integer value.  For example, if business hours start at 8am, then the value for Work_Hour_Start would be 8.
-** Default value: 8
+    * Default value: 8
 * Days: The number of days for which to generate traffic byte counts.  This is represented as an integer value.  For example, if a user wants to generate traffic for 2 weeks, the value for Days would be 14.
-** Default value: 7
+    * Default value: 7
 * Start_Date: The date to begin the traffic generation.  This is represented as a Python datetime date object, with the format YYYY-MM-DD.
-** Default value: datetime.date.today() - today's date
+    * Default value: datetime.date.today() - today's date
 * Low_Max: The maximum number of bytes generated during low-traffic periods.  A given byte count generated during the low-traffic periods will never be larger than this value.  This is represented as an integer value.
-** Default value: 1.25x1500000
+    * Default value: 1.25x1500000
 * High_Max: The maximum number of bytes generated during high-traffic periods.  A given byte count generated during the high-traffic periods will never be larger than this value.  This is represented as an integer value.
-** Default value: 1.23x10000000
+    * Default value: 1.23x10000000
 
 
 The source code for the Poisson Distribution can be found here:
