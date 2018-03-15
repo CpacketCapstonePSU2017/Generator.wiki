@@ -11,9 +11,9 @@ The Weibull distribution is one of the distribution functions implemented for th
 * **High_Max**
 
 
-The source code for the Weibull Distribution can be found here:
+## The source code for the Weibull Distribution can be found here:
 
-Generator/resources/weibull.py
+*Generator/resources/weibull.py*
 
 ## Sample Code
 `my_config = GeneratorConfig()`
