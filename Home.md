@@ -1,6 +1,6 @@
 # Welcome to the Generator wiki!
 
-P1: Overall purpose and functionality of the generator
+_P1: Overall purpose and functionality of the generator_
 
 ## Modules:
 * [**Generator**](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Generator)
