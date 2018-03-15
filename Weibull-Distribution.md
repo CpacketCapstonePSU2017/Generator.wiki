@@ -22,6 +22,6 @@ The Weibull distribution is one of the distribution functions implemented for th
 
 `my_generator = Generator(my_config)`
 
-## Reference
-* **get_array(int maximum, int increments):** internal function used to generate Poisson arrays.
-* **generate():** returns a Numpy array with timestamps and byte count columns. called automatically by the Generator.
+## Methods
+* `get_array(int maximum, int increments)`: internal function used to generate Poisson arrays.
+* `generate()`: returns a Numpy array with timestamps and byte count columns. called automatically by the Generator.
