@@ -3,6 +3,9 @@
 P1: Overall purpose and functionality of the generator
 
 ## Parameters:
+
+### The parameters for the generator are all contained in the [generator configuration](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Generator---Configuration) class.**
+
 * **Business_Hours**: The number of hours you want to designate as business hours, or high-traffic hours.  This is represented as an integer value.  For example, if business hours are from 8am-5pm, then the value for Business_Hours would be 9.
    * **Default value**: 6
 * **Work_Hour_Start**: The time at which work hours begin.  This is represented as an integer value.  For example, if business hours start at 8am, then the value for Work_Hour_Start would be 8.
@@ -32,6 +35,12 @@ P1: Overall purpose and functionality of the generator
 ### The current implemented distribution functions and their parameters are as follows:
 * Poisson: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Poisson-Distribution)
 * Weibull: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Weibull-Distribution)
+
+## Output Details
+*output details here*
+
+## Sample Script
+*sample script here*
 
 You can create a page for each of the modules.
 
