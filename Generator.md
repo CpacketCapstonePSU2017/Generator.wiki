@@ -1,8 +1,9 @@
 The Generator class uses the data from the generator config class to generate byte counts for traffic data and put it in a csv and/or in an InfluxDB database instance.
 
+# Generator
 /Generator/generator_framework/generator.py
 
-The Generator class contains the following functionality:
+# The Generator class contains the following functionality:
 
 write_data_to_csv: creates traffic data for a given number of days using a given distribution function (e.g. Weibull) and writes it to a csv file.  The title of the csv file will be the name of the distribution function followed by an underscore and the word "generated" (e.g. "weibull_generated.csv"), and the file will be saved in the generator resources folder (/Generator/resources).
 
