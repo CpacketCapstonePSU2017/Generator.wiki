@@ -15,7 +15,7 @@ The Poisson distribution is one of the distribution functions implemented for th
     * **Default value**: 1.23x10000000
 
 
-The source code for the Poisson Distribution can be found here:
+**The source code for the Poisson Distribution can be found here:**
 
 *Generator/resources/poisson.py*
 
