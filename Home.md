@@ -30,8 +30,8 @@ P1: Overall purpose and functionality of the generator
 
 ### The generator's required parameters for use depend on the distribution function chosen.
 ### The current implemented distribution functions and their parameters are as follows:
-* Poisson: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Poisson)
-* Weibull: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Weibull)
+* Poisson: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Poisson-Distribution)
+* Weibull: see [here](https://github.com/CpacketCapstonePSU2017/Generator/wiki/Weibull-Distribution)
 
 You can create a page for each of the modules.
 
