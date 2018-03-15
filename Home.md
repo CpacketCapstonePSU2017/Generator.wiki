@@ -2,6 +2,10 @@
 
 P1: Overall purpose and functionality of the generator
 
+P2: Parameters for use:
+* Poisson: see here
+* Weibull: see here
+
 You can create a page for each of the modules.
 
 TODO:
