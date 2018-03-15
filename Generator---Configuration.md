@@ -22,11 +22,11 @@ When setting each configuration parameter separately, it is important to note th
 `my_generator._Config.set_func_type(func_type_name)`
 
 ## Reference
-* **set_func_type(string func_type):** configure the distribution function type. valid inputs are "poisson" or "weibull"
-* **set_config(string db_name, int days, int high_max, int high_min, int low_max, int low_min,
+* `set_func_type(string func_type)`: configure the distribution function type. valid inputs are "poisson" or "weibull"
+* `set_config(string db_name, int days, int high_max, int high_min, int low_max, int low_min,
              int business_hrs, int shape, date() start_date, int work_hr_start, int scale,
-             string func_type):** configure every variable of the GeneratorConfig object.
-* **get_config():** returns an array with the current Generator Configuration
+             string func_type)`: configure every variable of the GeneratorConfig object.
+* `get_config()`: returns an array with the current Generator Configuration
 
 
 
