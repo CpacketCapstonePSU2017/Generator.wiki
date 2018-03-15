@@ -8,7 +8,7 @@ The Poisson distribution is one of the distribution functions implemented for th
 * **Low_Max**
 * **High_Max**
 
-## The source code for the Poisson Distribution can be found here:
+## Source code location:
 
 *Generator/resources/poisson.py*
 
